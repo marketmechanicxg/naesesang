@@ -82,7 +82,7 @@ const MEMORIES = [
   {
     depth: "2m",
     year:  "Chapter One",
-    title: "우리의 시작 All Started",
+    title: "우리의 시작",
     text:  "Masih inget nggak? Dari orang asing, pelan-pelan kita jadi “rumah” satu sama lain. Aku nggak pernah nyangka, pertemuan yang kelihatannya biasa aja, ternyata jadi salah satu hal terbaik yang pernah Tuhan kasih buat aku. 그날을 아직도 기억해.",
   },
   {
